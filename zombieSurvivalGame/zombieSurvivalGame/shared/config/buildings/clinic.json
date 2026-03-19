@@ -1,0 +1,84 @@
+{
+  "id": "clinic",
+  "label": "Field Clinic",
+  "weight": 2,
+  "landmark": false,
+  "wall_thickness": 12,
+  "wall_color": [
+    100,
+    120,
+    120
+  ],
+  "floor_color": [
+    60,
+    75,
+    75
+  ],
+  "grid_color": [
+    48,
+    60,
+    60
+  ],
+  "variants": [
+    {
+      "_comment": "7m x 5m (240x168px @ 36px/m)",
+      "walls": [
+        {
+          "x1": 0,
+          "y1": 0,
+          "x2": 240,
+          "y2": 0
+        },
+        {
+          "x1": 240,
+          "y1": 0,
+          "x2": 240,
+          "y2": 168
+        },
+        {
+          "x1": 0,
+          "y1": 168,
+          "x2": 240,
+          "y2": 168
+        },
+        {
+          "x1": 0,
+          "y1": 0,
+          "x2": 0,
+          "y2": 168
+        }
+      ],
+      "doors": [
+        {
+          "wall_idx": 3,
+          "offset": 0.5,
+          "width": 38
+        }
+      ],
+      "floor_vertices": [
+        [
+          6,
+          6
+        ],
+        [
+          234,
+          6
+        ],
+        [
+          234,
+          162
+        ],
+        [
+          6,
+          162
+        ]
+      ],
+      "bounding_box": [
+        0,
+        0,
+        240,
+        168
+      ]
+    }
+  ]
+}

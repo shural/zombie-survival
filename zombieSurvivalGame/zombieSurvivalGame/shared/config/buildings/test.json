@@ -1,0 +1,69 @@
+{
+  "id": "building_20260318_152810",
+  "label": "New Building",
+  "weight": 3,
+  "landmark": false,
+  "wall_thickness": 14,
+  "wall_color": [
+    90,
+    95,
+    120
+  ],
+  "floor_color": [
+    55,
+    60,
+    80
+  ],
+  "grid_color": [
+    44,
+    48,
+    64
+  ],
+  "variants": [
+    {
+      "_comment": "8m x 4m (285x149px @ 36px/m)",
+      "walls": [
+        {
+          "x1": 0,
+          "y1": 0,
+          "x2": 285,
+          "y2": 149,
+          "texture": "/var/folders/hp/ptsjk88d4fv17r_wj8lkwtc00000gn/T/refimg_offkv9bs.png",
+          "texture_mode": "crop",
+          "texture_uv": [
+            209.5,
+            304.5,
+            321.6,
+            14.0,
+            27.6009
+          ]
+        }
+      ],
+      "doors": [],
+      "floor_vertices": [
+        [
+          14,
+          14
+        ],
+        [
+          271,
+          14
+        ],
+        [
+          271,
+          135
+        ],
+        [
+          14,
+          135
+        ]
+      ],
+      "bounding_box": [
+        0,
+        0,
+        285,
+        149
+      ]
+    }
+  ]
+}

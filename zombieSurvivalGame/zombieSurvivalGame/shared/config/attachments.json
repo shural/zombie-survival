@@ -1,0 +1,27 @@
+{
+  "_comment": "Per-attachment item properties and effects. Each key must match an ItemType value whose item_type='attachment' in items.json.",
+  "_units": {
+    "attachment_category": "semantic slot-type category; slot accepts[] references this value. Multiple ItemTypes can share a category (e.g. 4x_scope and 8x_scope both → 'scope').",
+    "spread": "spread multiplier applied when this attachment is installed (1.0 = no effect, <1.0 = tighter grouping)"
+  },
+  "attachments": {
+    "scope": {
+      "attachment_category": "scope",
+      "zoom_level": 4,
+      "spread": 1.0
+    },
+    "sniper_scope": {
+      "attachment_category": "scope",
+      "zoom_level": 16,
+      "spread": 0.8
+    },
+    "gunstock": {
+      "attachment_category": "stock",
+      "spread": 0.70
+    },
+    "flashlight": {
+      "attachment_category": "light",
+      "spread": 1.0
+    }
+  }
+}

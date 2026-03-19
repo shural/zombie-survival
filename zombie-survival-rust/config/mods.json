@@ -1,0 +1,93 @@
+{
+  "_comment": "Weapon mod slot configuration. Each weapon key must match an ItemType value.",
+  "_units": {
+    "rel_pos": "[x, y] in normalised units relative to gun sprite centre (±0.5 = half image width/height). Positive x = right, positive y = down.",
+    "accepts": "list of attachment_category values that can fill this slot (see items.json attachment_category field)"
+  },
+  "weapons": {
+    "mosin_nagant": [
+      {
+        "id": "scope",
+        "label": "瞄准镜",
+        "accepts": [
+          "scope"
+        ],
+        "rel_pos": [
+          0.033,
+          -0.258
+        ]
+      },
+      {
+        "id": "stock",
+        "label": "枪托",
+        "accepts": [
+          "stock"
+        ],
+        "rel_pos": [
+          -0.617,
+          0.025
+        ]
+      },
+      {
+        "id": "undergrip",
+        "label": "下挂",
+        "accepts": [
+          "light"
+        ],
+        "rel_pos": [
+          0.379,
+          0.171
+        ]
+      }
+    ],
+    "ak47": [
+      {
+        "id": "scope",
+        "label": "瞄准镜",
+        "accepts": [
+          "scope"
+        ],
+        "rel_pos": [
+          -0.017,
+          -0.283
+        ]
+      },
+      {
+        "id": "stock",
+        "label": "枪托",
+        "accepts": [
+          "stock"
+        ],
+        "rel_pos": [
+          -0.65,
+          -0.021
+        ]
+      },
+      {
+        "id": "undergrip",
+        "label": "下挂",
+        "accepts": [
+          "light"
+        ],
+        "rel_pos": [
+          0.367,
+          0.15
+        ]
+      }
+    ],
+    "mp5": [
+      {
+        "id": "stock",
+        "label": "stock",
+        "accepts": [
+          "stock"
+        ],
+        "rel_pos": [
+          -0.504,
+          -0.037
+        ]
+      }
+    ],
+    "compound_bow": []
+  }
+}

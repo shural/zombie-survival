@@ -1,0 +1,53 @@
+{
+  "id": "new_building",
+  "label": "New Building",
+  "weight": 3,
+  "landmark": false,
+  "wall_thickness": 14,
+  "wall_color": [
+    90,
+    95,
+    120
+  ],
+  "floor_color": [
+    55,
+    60,
+    80
+  ],
+  "grid_color": [
+    44,
+    48,
+    64
+  ],
+  "variants": [
+    {
+      "_comment": "0m x 0m (0x0px @ 36px/m)",
+      "walls": [],
+      "doors": [],
+      "floor_vertices": [
+        [
+          14,
+          14
+        ],
+        [
+          -14,
+          14
+        ],
+        [
+          -14,
+          -14
+        ],
+        [
+          14,
+          -14
+        ]
+      ],
+      "bounding_box": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

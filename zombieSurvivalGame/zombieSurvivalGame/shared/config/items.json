@@ -1,0 +1,159 @@
+{
+  "_comment": "Item type definitions. Each key must match an ItemType enum value in shared/item.py.",
+  "_item_types": {
+    "general":    "Consumables and misc items (medkit, ammo, food, key)",
+    "weapon":     "Weapons — detailed stats live in weapons.json",
+    "attachment": "Gun attachments — bonuses and effects live in attachments.json"
+  },
+  "_sprite_notes": {
+    "sprite_file":  "filename (no path) inside frontend/assets/sprites/",
+    "display_size": "in-world sprite size in pixels when held by player",
+    "transform":    "optional post-load correction: {rotate: degrees_ccw} and/or {flip_x: true}"
+  },
+  "items": {
+    "medkit": {
+      "item_type":      "general",
+      "name":           "Med Kit",
+      "label":          "✚",
+      "color":          [220, 60,  60],
+      "stackable":      true,
+      "description":    "Restores health.",
+      "attachment_tag": null,
+      "sprite_file":    "item_medkit.png",
+      "display_size":   28,
+      "transform":      {}
+    },
+    "ammo": {
+      "item_type":      "general",
+      "name":           "Ammo Box",
+      "label":          "⊕",
+      "color":          [220, 180, 50],
+      "stackable":      true,
+      "description":    "Refills your magazine.",
+      "attachment_tag": null,
+      "sprite_file":    "item_ammo.png",
+      "display_size":   28,
+      "transform":      {}
+    },
+    "food": {
+      "item_type":      "general",
+      "name":           "Canned Food",
+      "label":          "⬡",
+      "color":          [60,  200, 90],
+      "stackable":      true,
+      "description":    "Reduces hunger.",
+      "attachment_tag": null,
+      "sprite_file":    "item_food.png",
+      "display_size":   28,
+      "transform":      {}
+    },
+    "key": {
+      "item_type":      "general",
+      "name":           "Key",
+      "label":          "⚷",
+      "color":          [100, 160, 255],
+      "stackable":      false,
+      "description":    "Opens a locked door.",
+      "attachment_tag": null,
+      "sprite_file":    "item_key.png",
+      "display_size":   22,
+      "transform":      {}
+    },
+    "flashlight": {
+      "item_type":      "attachment",
+      "name":           "Flashlight",
+      "label":          "☀",
+      "color":          [200, 200, 180],
+      "stackable":      false,
+      "description":    "Illuminates the dark.",
+      "attachment_tag": null,
+      "sprite_file":    "item_flashlight.png",
+      "display_size":   28,
+      "transform":      {}
+    },
+    "scope": {
+      "item_type":      "attachment",
+      "name":           "Rifle Scope",
+      "label":          "🔭",
+      "color":          [60,  80,  55],
+      "stackable":      false,
+      "description":    "4× telescopic sight. Mount on Mosin-Nagant for enhanced accuracy.",
+      "attachment_tag": "4×",
+      "sprite_file":    "item_scope.png",
+      "display_size":   42,
+      "transform":      {}
+    },
+    "sniper_scope": {
+      "item_type":      "attachment",
+      "name":           "16× Sniper Scope",
+      "label":          "🔭",
+      "color":          [30,  50,  30],
+      "stackable":      false,
+      "description":    "16× long-range scope. Sees across the entire loaded world.",
+      "attachment_tag": "16×",
+      "sprite_file":    "item_sniper_scope.png",
+      "display_size":   48,
+      "transform":      {}
+    },
+    "gunstock": {
+      "item_type":      "attachment",
+      "name":           "Rifle Stock",
+      "label":          "🪵",
+      "color":          [120, 80,  45],
+      "stackable":      false,
+      "description":    "Ergonomic rifle stock. Reduces spread and recoil.",
+      "attachment_tag": "托",
+      "sprite_file":    "item_gunstock.png",
+      "display_size":   48,
+      "transform":      {}
+    },
+    "mosin_nagant": {
+      "item_type":      "weapon",
+      "name":           "Mosin-Nagant M91/30",
+      "label":          "🔫",
+      "color":          [140, 100, 60],
+      "stackable":      false,
+      "description":    "7.62×54mmR. Five rounds, one shot at a time.",
+      "attachment_tag": null,
+      "sprite_file":    "item_mosin_nagant.png",
+      "display_size":   80,
+      "transform":      {}
+    },
+    "ak47": {
+      "item_type":      "weapon",
+      "name":           "AK-47",
+      "label":          "🔫",
+      "color":          [80,  90,  70],
+      "stackable":      false,
+      "description":    "7.62×39mm. Thirty rounds. No mercy.",
+      "attachment_tag": null,
+      "sprite_file":    "item_ak47.png",
+      "display_size":   65,
+      "transform":      {}
+    },
+    "mp5": {
+      "item_type":      "weapon",
+      "name":           "MP5 SMG",
+      "label":          "🔫",
+      "color":          [60,  80, 100],
+      "stackable":      false,
+      "description":    "9mm. Thirty rounds. Spray and pray.",
+      "attachment_tag": null,
+      "sprite_file":    "item_mp5.png",
+      "display_size":   58,
+      "transform":      {"flip_x": true}
+    },
+    "compound_bow": {
+      "item_type":      "weapon",
+      "name":           "Compound Bow",
+      "label":          "🏹",
+      "color":          [40,  80,  40],
+      "stackable":      false,
+      "description":    "Hold to draw, release to fire. Silent and deadly.",
+      "attachment_tag": null,
+      "sprite_file":    "item_compound_bow.png",
+      "display_size":   70,
+      "transform":      {"rotate": 135}
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "factory",
+  "label": "Industrial Factory",
+  "weight": 2,
+  "wall_thickness": 20,
+  "wall_color": [
+    85,
+    80,
+    70
+  ],
+  "floor_color": [
+    50,
+    45,
+    40
+  ],
+  "grid_color": [
+    40,
+    36,
+    32
+  ],
+  "variants": [
+    {
+      "_comment": "10m x 9m exterior (360 x 324px @ 36px/m)",
+      "walls": [
+        {
+          "x1": 10,
+          "y1": 10,
+          "x2": 350,
+          "y2": 10
+        },
+        {
+          "x1": 350,
+          "y1": 10,
+          "x2": 350,
+          "y2": 314
+        },
+        {
+          "x1": 10,
+          "y1": 314,
+          "x2": 350,
+          "y2": 314
+        },
+        {
+          "x1": 10,
+          "y1": 10,
+          "x2": 10,
+          "y2": 314
+        }
+      ],
+      "doors": [
+        {
+          "wall_idx": 2,
+          "offset": 0.5,
+          "width": 72
+        },
+        {
+          "wall_idx": 0,
+          "offset": 0.5,
+          "width": 72
+        }
+      ],
+      "floor_vertices": [
+        [
+          20,
+          20
+        ],
+        [
+          340,
+          20
+        ],
+        [
+          340,
+          304
+        ],
+        [
+          20,
+          304
+        ]
+      ],
+      "bounding_box": [
+        0,
+        0,
+        360,
+        324
+      ]
+    }
+  ]
+}

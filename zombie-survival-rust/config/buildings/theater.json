@@ -1,0 +1,106 @@
+{
+  "id": "theater",
+  "label": "City Theater",
+  "weight": 0,
+  "landmark": true,
+  "wall_thickness": 20,
+  "wall_color": [
+    110,
+    85,
+    130
+  ],
+  "floor_color": [
+    70,
+    50,
+    85
+  ],
+  "grid_color": [
+    55,
+    40,
+    68
+  ],
+  "variants": [
+    {
+      "_comment": "60m x 40m theater (2160x1440px). Auditorium + stage wing + lobby.",
+      "walls": [
+        {
+          "x1": 10,
+          "y1": 10,
+          "x2": 2150,
+          "y2": 10
+        },
+        {
+          "x1": 2150,
+          "y1": 10,
+          "x2": 2150,
+          "y2": 1430
+        },
+        {
+          "x1": 10,
+          "y1": 1430,
+          "x2": 2150,
+          "y2": 1430
+        },
+        {
+          "x1": 10,
+          "y1": 10,
+          "x2": 10,
+          "y2": 1430
+        },
+        {
+          "x1": 10,
+          "y1": 480,
+          "x2": 1440,
+          "y2": 480
+        },
+        {
+          "x1": 1440,
+          "y1": 10,
+          "x2": 1440,
+          "y2": 480
+        }
+      ],
+      "doors": [
+        {
+          "wall_idx": 2,
+          "offset": 0.25,
+          "width": 108
+        },
+        {
+          "wall_idx": 2,
+          "offset": 0.75,
+          "width": 108
+        },
+        {
+          "wall_idx": 0,
+          "offset": 0.5,
+          "width": 90
+        }
+      ],
+      "floor_vertices": [
+        [
+          20,
+          20
+        ],
+        [
+          2140,
+          20
+        ],
+        [
+          2140,
+          1420
+        ],
+        [
+          20,
+          1420
+        ]
+      ],
+      "bounding_box": [
+        0,
+        0,
+        2160,
+        1440
+      ]
+    }
+  ]
+}

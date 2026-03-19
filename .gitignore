@@ -1,0 +1,15 @@
+# Rust build artifacts
+target/
+Cargo.lock
+
+# macOS
+__MACOSX/
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OMC state
+.omc/

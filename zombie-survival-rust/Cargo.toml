@@ -1,0 +1,58 @@
+[package]
+name = "zombie-survival"
+version = "0.1.0"
+edition = "2021"
+authors = ["Zombie Survival Team"]
+description = "Top-down zombie survival game with infinite world generation"
+license = "MIT"
+
+[dependencies]
+# Game Framework
+macroquad = "0.4"
+
+# Math & Physics
+nalgebra = "0.33"
+rand = "0.8"
+rand_chacha = "0.3"
+
+# ECS
+hecs = "0.10"
+
+# Audio
+rodio = "0.19"
+hound = "3.5"
+
+# UI (for editors)
+egui = "0.29"
+eframe = "0.29"
+rfd = "0.15"
+
+# Utilities
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+log = "0.4"
+env_logger = "0.11"
+parking_lot = "0.12"
+rayon = "1.10"
+smallvec = "1.13"
+bitflags = "2.6"
+
+# Async
+tokio = { version = "1.0", features = ["rt-multi-thread", "fs", "sync"] }
+
+[profile.release]
+lto = true
+codegen-units = 1
+opt-level = 3
+strip = true
+
+[profile.dev]
+opt-level = 1
+
+[[bin]]
+name = "building_editor"
+path = "building_editor_bin.rs"
+
+[[bin]]
+name = "mod_editor"
+path = "mod_editor_bin.rs"

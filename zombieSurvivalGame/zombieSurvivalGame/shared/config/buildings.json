@@ -1,0 +1,308 @@
+[
+  {
+    "id": "cabin",
+    "label": "Abandoned Cabin",
+    "weight": 5,
+    "wall_thickness": 12,
+    "wall_color": [105, 90, 75],
+    "floor_color": [72, 60, 50],
+    "grid_color": [58, 48, 40],
+    "variants": [
+      {
+        "_comment": "8m x 6m exterior (288 x 216px @ 36px/m)",
+        "walls": [
+          { "x1":  6, "y1":  6, "x2": 282, "y2":  6 },
+          { "x1": 282, "y1":  6, "x2": 282, "y2": 210 },
+          { "x1":  6, "y1": 210, "x2": 282, "y2": 210 },
+          { "x1":  6, "y1":  6, "x2":  6,  "y2": 210 }
+        ],
+        "doors": [
+          { "wall_idx": 2, "offset": 0.5, "width": 38 }
+        ],
+        "floor_vertices": [
+          [12, 12], [276, 12], [276, 204], [12, 204]
+        ],
+        "bounding_box": [0, 0, 288, 216]
+      }
+    ]
+  },
+  {
+    "id": "warehouse",
+    "label": "Warehouse",
+    "weight": 4,
+    "wall_thickness": 16,
+    "wall_color": [100, 105, 110],
+    "floor_color": [65, 68, 70],
+    "grid_color": [50, 52, 55],
+    "variants": [
+      {
+        "_comment": "10m x 8m exterior (360 x 288px @ 36px/m)",
+        "walls": [
+          { "x1":  8, "y1":  8, "x2": 352, "y2":  8 },
+          { "x1": 352, "y1":  8, "x2": 352, "y2": 280 },
+          { "x1":  8, "y1": 280, "x2": 352, "y2": 280 },
+          { "x1":  8, "y1":  8, "x2":  8,  "y2": 280 }
+        ],
+        "doors": [
+          { "wall_idx": 0, "offset": 0.5, "width": 72 }
+        ],
+        "floor_vertices": [
+          [16, 16], [344, 16], [344, 272], [16, 272]
+        ],
+        "bounding_box": [0, 0, 360, 288]
+      }
+    ]
+  },
+  {
+    "id": "office",
+    "label": "Office Block",
+    "weight": 3,
+    "wall_thickness": 14,
+    "wall_color": [90, 95, 120],
+    "floor_color": [55, 60, 80],
+    "grid_color": [44, 48, 64],
+    "variants": [
+      {
+        "_comment": "9m x 7m exterior (324 x 252px @ 36px/m)",
+        "walls": [
+          { "x1":  7, "y1":  7, "x2": 317, "y2":  7 },
+          { "x1": 317, "y1":  7, "x2": 317, "y2": 245 },
+          { "x1":  7, "y1": 245, "x2": 317, "y2": 245 },
+          { "x1":  7, "y1":  7, "x2":  7,  "y2": 245 }
+        ],
+        "doors": [
+          { "wall_idx": 1, "offset": 0.5, "width": 42 }
+        ],
+        "floor_vertices": [
+          [14, 14], [310, 14], [310, 238], [14, 238]
+        ],
+        "bounding_box": [0, 0, 324, 252]
+      }
+    ]
+  },
+  {
+    "id": "factory",
+    "label": "Industrial Factory",
+    "weight": 2,
+    "wall_thickness": 20,
+    "wall_color": [85, 80, 70],
+    "floor_color": [50, 45, 40],
+    "grid_color": [40, 36, 32],
+    "variants": [
+      {
+        "_comment": "10m x 9m exterior (360 x 324px @ 36px/m)",
+        "walls": [
+          { "x1": 10, "y1": 10, "x2": 350, "y2": 10 },
+          { "x1": 350, "y1": 10, "x2": 350, "y2": 314 },
+          { "x1": 10, "y1": 314, "x2": 350, "y2": 314 },
+          { "x1": 10, "y1": 10, "x2": 10,  "y2": 314 }
+        ],
+        "doors": [
+          { "wall_idx": 2, "offset": 0.5, "width": 72 },
+          { "wall_idx": 0, "offset": 0.5, "width": 72 }
+        ],
+        "floor_vertices": [
+          [20, 20], [340, 20], [340, 304], [20, 304]
+        ],
+        "bounding_box": [0, 0, 360, 324]
+      }
+    ]
+  },
+  {
+    "id": "clinic",
+    "label": "Field Clinic",
+    "weight": 2,
+    "wall_thickness": 12,
+    "wall_color": [100, 120, 120],
+    "floor_color": [60, 75, 75],
+    "grid_color": [48, 60, 60],
+    "variants": [
+      {
+        "_comment": "7m x 5m exterior (252 x 180px @ 36px/m)",
+        "walls": [
+          { "x1":  6, "y1":  6, "x2": 246, "y2":  6 },
+          { "x1": 246, "y1":  6, "x2": 246, "y2": 174 },
+          { "x1":  6, "y1": 174, "x2": 246, "y2": 174 },
+          { "x1":  6, "y1":  6, "x2":  6,  "y2": 174 }
+        ],
+        "doors": [
+          { "wall_idx": 3, "offset": 0.5, "width": 38 }
+        ],
+        "floor_vertices": [
+          [12, 12], [240, 12], [240, 168], [12, 168]
+        ],
+        "bounding_box": [0, 0, 252, 180]
+      }
+    ]
+  },
+  {
+    "id": "bunker",
+    "label": "Concrete Bunker",
+    "weight": 1,
+    "wall_thickness": 22,
+    "wall_color": [75, 80, 75],
+    "floor_color": [48, 52, 48],
+    "grid_color": [38, 42, 38],
+    "variants": [
+      {
+        "_comment": "8m x 8m octagonal exterior (288 x 288px @ 36px/m)",
+        "walls": [
+          { "x1":  79, "y1":  14, "x2": 209, "y2":  14 },
+          { "x1": 209, "y1":  14, "x2": 274, "y2":  79 },
+          { "x1": 274, "y1":  79, "x2": 274, "y2": 209 },
+          { "x1": 274, "y1": 209, "x2": 209, "y2": 274 },
+          { "x1":  79, "y1": 274, "x2": 209, "y2": 274 },
+          { "x1":  14, "y1": 209, "x2":  79, "y2": 274 },
+          { "x1":  14, "y1":  79, "x2":  14, "y2": 209 },
+          { "x1":  79, "y1":  14, "x2":  14, "y2":  79 }
+        ],
+        "doors": [
+          { "wall_idx": 4, "offset": 0.5, "width": 54 }
+        ],
+        "floor_vertices": [
+          [94, 40], [194, 40],
+          [248, 94], [248, 194],
+          [194, 248], [94, 248],
+          [40, 194], [40, 94]
+        ],
+         "bounding_box": [0, 0, 288, 288]
+      }
+    ]
+  },
+  {
+    "id": "theater",
+    "label": "City Theater",
+    "weight": 0,
+    "landmark": true,
+    "wall_thickness": 20,
+    "wall_color": [110, 85, 130],
+    "floor_color": [70, 50, 85],
+    "grid_color": [55, 40, 68],
+    "variants": [
+      {
+        "_comment": "60m x 40m theater (2160x1440px). Auditorium + stage wing + lobby.",
+        "walls": [
+          { "x1":  10, "y1":  10, "x2": 2150, "y2":   10 },
+          { "x1": 2150, "y1":  10, "x2": 2150, "y2": 1430 },
+          { "x1":  10, "y1": 1430, "x2": 2150, "y2": 1430 },
+          { "x1":  10, "y1":  10, "x2":   10, "y2": 1430 },
+          { "x1":  10, "y1":  480, "x2": 1440, "y2":  480 },
+          { "x1": 1440, "y1":  10, "x2": 1440, "y2":  480 }
+        ],
+        "doors": [
+          { "wall_idx": 2, "offset": 0.25, "width": 108 },
+          { "wall_idx": 2, "offset": 0.75, "width": 108 },
+          { "wall_idx": 0, "offset": 0.5,  "width":  90 }
+        ],
+        "floor_vertices": [
+          [20, 20], [2140, 20], [2140, 1420], [20, 1420]
+        ],
+        "bounding_box": [0, 0, 2160, 1440]
+      }
+    ]
+  },
+  {
+    "id": "hospital",
+    "label": "City Hospital",
+    "weight": 0,
+    "landmark": true,
+    "wall_thickness": 22,
+    "wall_color": [100, 130, 130],
+    "floor_color": [62, 82, 82],
+    "grid_color": [50, 66, 66],
+    "variants": [
+      {
+        "_comment": "70m x 50m hospital (2520x1800px). Cross-shaped with inner courtyard.",
+        "walls": [
+          { "x1":  11, "y1":  11, "x2": 2509, "y2":   11 },
+          { "x1": 2509, "y1":  11, "x2": 2509, "y2": 1789 },
+          { "x1":  11, "y1": 1789, "x2": 2509, "y2": 1789 },
+          { "x1":  11, "y1":  11, "x2":   11, "y2": 1789 },
+          { "x1": 720, "y1": 540, "x2": 1800, "y2":  540 },
+          { "x1": 720, "y1": 540, "x2":  720, "y2": 1260 },
+          { "x1": 1800, "y1": 540, "x2": 1800, "y2": 1260 },
+          { "x1": 720, "y1": 1260, "x2": 1800, "y2": 1260 }
+        ],
+        "doors": [
+          { "wall_idx": 2, "offset": 0.5,  "width": 180 },
+          { "wall_idx": 1, "offset": 0.5,  "width":  90 },
+          { "wall_idx": 3, "offset": 0.5,  "width":  90 },
+          { "wall_idx": 0, "offset": 0.5,  "width":  90 }
+        ],
+        "floor_vertices": [
+          [22, 22], [2498, 22], [2498, 1778], [22, 1778]
+        ],
+        "bounding_box": [0, 0, 2520, 1800]
+      }
+    ]
+  },
+  {
+    "id": "library",
+    "label": "Public Library",
+    "weight": 0,
+    "landmark": true,
+    "wall_thickness": 18,
+    "wall_color": [130, 110, 80],
+    "floor_color": [82, 70, 50],
+    "grid_color": [66, 56, 40],
+    "variants": [
+      {
+        "_comment": "55m x 40m library (1980x1440px). Main hall + reading wings + rotunda.",
+        "walls": [
+          { "x1":   9, "y1":   9, "x2": 1971, "y2":    9 },
+          { "x1": 1971, "y1":   9, "x2": 1971, "y2": 1431 },
+          { "x1":   9, "y1": 1431, "x2": 1971, "y2": 1431 },
+          { "x1":   9, "y1":   9, "x2":    9, "y2": 1431 },
+          { "x1": 540, "y1": 360, "x2": 1440, "y2":  360 },
+          { "x1": 540, "y1": 360, "x2":  540, "y2": 1080 },
+          { "x1": 1440, "y1": 360, "x2": 1440, "y2": 1080 },
+          { "x1": 540, "y1": 1080, "x2": 1440, "y2": 1080 }
+        ],
+        "doors": [
+          { "wall_idx": 2, "offset": 0.5,  "width": 144 },
+          { "wall_idx": 7, "offset": 0.5,  "width": 108 },
+          { "wall_idx": 0, "offset": 0.5,  "width":  90 }
+        ],
+        "floor_vertices": [
+          [18, 18], [1962, 18], [1962, 1422], [18, 1422]
+        ],
+        "bounding_box": [0, 0, 1980, 1440]
+      }
+    ]
+  },
+  {
+    "id": "city_hall",
+    "label": "City Hall",
+    "weight": 0,
+    "landmark": true,
+    "wall_thickness": 24,
+    "wall_color": [120, 115, 95],
+    "floor_color": [76, 72, 58],
+    "grid_color": [60, 58, 46],
+    "variants": [
+      {
+        "_comment": "80m x 55m city hall (2880x1980px). Central atrium + two side wings.",
+        "walls": [
+          { "x1":  12, "y1":  12, "x2": 2868, "y2":   12 },
+          { "x1": 2868, "y1":  12, "x2": 2868, "y2": 1968 },
+          { "x1":  12, "y1": 1968, "x2": 2868, "y2": 1968 },
+          { "x1":  12, "y1":  12, "x2":   12, "y2": 1968 },
+          { "x1": 720, "y1": 540, "x2": 2160, "y2":  540 },
+          { "x1": 720, "y1": 540, "x2":  720, "y2": 1440 },
+          { "x1": 2160, "y1": 540, "x2": 2160, "y2": 1440 },
+          { "x1": 720, "y1": 1440, "x2": 2160, "y2": 1440 }
+        ],
+        "doors": [
+          { "wall_idx": 2, "offset": 0.5,  "width": 216 },
+          { "wall_idx": 0, "offset": 0.5,  "width": 144 },
+          { "wall_idx": 1, "offset": 0.5,  "width": 108 },
+          { "wall_idx": 3, "offset": 0.5,  "width": 108 }
+        ],
+        "floor_vertices": [
+          [24, 24], [2856, 24], [2856, 1956], [24, 1956]
+        ],
+        "bounding_box": [0, 0, 2880, 1980]
+      }
+    ]
+  }
+]
